@@ -1,0 +1,24 @@
+NutriCoachAI/
+├── flutter_app/
+│   ├── lib/
+│   │   ├── screens/
+│   │   ├── models/
+│   │   ├── services/
+│   │   └── main.dart
+│   └── pubspec.yaml
+│
+├── backend/
+│   ├── app.py
+│   ├── routes/
+│   ├── services/
+│   ├── openai_service.py
+│   └── requirements.txt
+│
+├── database/
+│   ├── schema.sql
+│   └── seed.sql
+│
+├── docs/
+│   └── api-spec.md
+│
+└── README.md
